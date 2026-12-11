@@ -1,0 +1,6 @@
+{"update_id":1,"message":{"chat":{"id":12345,"type":"private"},"text":"/opt"}}
+{"update_id":2,"update":{"update_id":2,"message":{"chat":{"id":12345,"type":"private"},"voice":{"file_id":"DEMO"}}},"voice_transcript":"30 кубов бетона М300 и 5 тонн арматуры 12 мм"}
+{"update_id":3,"message":{"chat":{"id":12345,"type":"private"},"text":"Согласен на замену"}}
+{"update_id":4,"message":{"chat":{"id":12345,"type":"private"},"text":"Нужна доставка"}}
+{"update_id":5,"message":{"chat":{"id":12345,"type":"private"},"text":"Демонстрационная зона доставки № 000"}}
+{"update_id":6,"message":{"chat":{"id":12345,"type":"private"},"text":"Подтвердить заявку"}}

@@ -1,0 +1,47 @@
+{
+  "ref": "ОПТ-0001",
+  "scope": "wholesale",
+  "channel": "Веб-витрина",
+  "created": "2026-12-11T14:09:36+00:00",
+  "revision": 1,
+  "filename": "price.xlsx",
+  "quote": {
+    "items": [
+      {
+        "code": "W-101",
+        "name": "Бетон М300",
+        "qty": "30",
+        "unit": "м³",
+        "price": 590000,
+        "total": 17700000,
+        "status": "ready",
+        "stock": 170,
+        "original": "Бетон М300",
+        "alt": null
+      },
+      {
+        "code": "W-103",
+        "name": "Арматура А500С 12 мм, партия Б",
+        "qty": "5",
+        "unit": "т",
+        "price": 5950000,
+        "total": 29750000,
+        "status": "substituted",
+        "stock": 2,
+        "original": "Арматура А500С 12 мм",
+        "alt": {
+          "name": "Арматура А500С 12 мм, партия Б",
+          "price": 5950000,
+          "code": "W-103"
+        }
+      }
+    ],
+    "subtotal": 47450000,
+    "shipping": 450000,
+    "total": 47900000,
+    "complete": true
+  },
+  "shipping": "delivery",
+  "slot": "",
+  "dispatch": "local"
+}

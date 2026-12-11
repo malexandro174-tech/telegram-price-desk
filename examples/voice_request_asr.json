@@ -1,0 +1,12 @@
+{
+  "audio": "voice_request.ogg",
+  "source": "Синтезированный тестовый заказ, Microsoft Irina (SAPI, ru-RU)",
+  "asr_engine": "Vosk 0.3.45 / vosk-model-small-ru-0.22",
+  "model_source": "https://alphacephei.com/vosk/models",
+  "duration_seconds": 7.379188,
+  "codec": "opus",
+  "channels": 1,
+  "sha256": "f9325fbf2eb53813c3dfb56d1da7a99531618c47d68b1624df8c75ea177b3631",
+  "raw_transcript": "тридцать кубов бетона марки триста пять тонны арматуры двенадцать миллиметров",
+  "review": "Покупатель может исправить расшифровку перед отправкой. В этом примере распознаватель пропустил союз и обозначение марки, сохранил оба объёма."
+}

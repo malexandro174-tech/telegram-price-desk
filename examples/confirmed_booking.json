@@ -1,0 +1,29 @@
+{
+  "ref": "СТМ-0002",
+  "scope": "clinic",
+  "channel": "Веб-витрина",
+  "created": "2026-12-11T14:09:36+00:00",
+  "revision": 1,
+  "filename": "price.xlsx",
+  "quote": {
+    "items": [
+      {
+        "code": "C-202",
+        "name": "Профессиональная гигиена",
+        "qty": "1",
+        "unit": "услуга",
+        "price": 490000,
+        "total": 490000,
+        "status": "ready"
+      }
+    ],
+    "subtotal": 490000,
+    "shipping": 0,
+    "total": 490000,
+    "complete": true
+  },
+  "address": "",
+  "shipping": null,
+  "slot": "2026-12-12 10:00",
+  "dispatch": "local"
+}
